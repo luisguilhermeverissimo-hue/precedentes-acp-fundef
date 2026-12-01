@@ -1,0 +1,54 @@
+/* ==========================================================================
+   Monteiro e Monteiro Advogados Associados — tokens e componentes
+   Fonte digital: Outfit (substituta da Kamerik 105, já usada nos materiais)
+   Este arquivo fica em assets/css/ — os caminhos abaixo são relativos a ele.
+   ========================================================================== */
+@font-face{
+  font-family:'Outfit';
+  src:url('../fonts/Outfit-VariableFont.ttf') format('truetype');
+  font-weight:100 900; font-style:normal; font-display:block;
+}
+
+:root{
+  /* Cores oficiais (manual de marca) */
+  --mm-verde:#006851;        /* Pantone 342 C — cor principal */
+  --mm-menta:#00A170;        /* Pantone 16-5938 TCX Mint — destaque */
+  --mm-cinza:#AEADB3;        /* Pantone 877 C — secundária (logo, grafismo) */
+  --mm-grafite:#1C1C1C;      /* fundo escuro neutro do manual */
+  --mm-branco:#FFFFFF;
+
+  /* Cores de aplicação (extraídas dos materiais do escritório) */
+  --mm-verde-tinta:#0C5844;  /* títulos e destaques em fundo claro */
+  --mm-floresta:#0D251A;     /* fundo escuro esverdeado */
+  --mm-texto:#3D4A44;        /* texto corrido em fundo claro */
+  --mm-rotulo:#9AA19E;       /* rótulos curtos em caixa-alta, rodapé */
+  --mm-linha:#C8D5CF;        /* fios finos em fundo claro */
+  --mm-sobre-verde:#BFD9D4;  /* texto secundário sobre --mm-verde (branco 75%) */
+  --mm-sobre-escuro:#D7E3DC; /* texto corrido sobre fundos escuros/foto */
+
+  /* Tons de apoio (escala percentual do manual) */
+  --mm-verde-10:#E6F0EE;
+  --mm-verde-20:#CCE1DC;
+  --mm-menta-10:#E6F6F1;
+
+  --mm-fonte:'Outfit','Kamerik 105',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:var(--mm-fonte);color:var(--mm-texto);
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;
+  -webkit-font-smoothing:antialiased}
+
+/* Rótulo espaçado em caixa-alta ("eyebrow"). Só para textos curtos. */
+.mm-rotulo{font-weight:600;text-transform:uppercase;letter-spacing:.32em;color:var(--mm-rotulo);line-height:1.5}
+/* Número de seção: peso Thin, grande, menta */
+.mm-num{font-weight:100;color:var(--mm-menta);line-height:.85;letter-spacing:-.02em}
+/* Assinatura de rodapé */
+.mm-assinatura{font-weight:500;text-transform:uppercase;letter-spacing:.3em;color:var(--mm-rotulo);white-space:nowrap}
+.mm-assinatura:empty::before{content:"Monteiro e Monteiro Advogados Associados"}
+/* Destaque dentro do texto corrido: seminegrito verde, nunca itálico */
+.mm-forte{font-weight:600;color:var(--mm-verde-tinta)}
+/* Régua curta menta */
+.mm-regua{display:block;width:46pt;height:2pt;background:var(--mm-menta)}
+/* Grafismo de contorno (usar <img class="mm-grafismo" src=".../grafismo-contorno-*.svg">) */
+.mm-grafismo{position:absolute;pointer-events:none;user-select:none}

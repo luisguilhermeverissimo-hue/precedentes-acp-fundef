@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precedentes ACP FUNDEF · TRF1</title>
+<link rel="stylesheet" href="mm/css/monteiro.css">
+<style>
+:root{--lateral:300px}
+html{background:#fff}
+body{background:#fff;font-weight:300;font-size:15px;line-height:1.6;color:var(--mm-texto)}
+button,input,select{font-family:var(--mm-fonte);font-size:14px;color:var(--mm-texto)}
+a{color:var(--mm-verde-tinta)}
+.casco{max-width:1320px;margin:0 auto;padding:0 40px}
+
+/* topo */
+.topo{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 0 22px;border-bottom:1px solid var(--mm-linha)}
+.topo img{width:200px;height:auto;display:block}
+.topo .mm-rotulo{font-size:10px}
+.abertura{padding:34px 0 8px}
+.abertura h1{font-weight:400;font-size:34px;line-height:1.2;color:var(--mm-verde-tinta);letter-spacing:-.01em}
+.abertura p{margin-top:10px;max-width:860px;font-size:15.5px}
+.abertura .mm-forte{font-weight:600}
+
+/* busca */
+.busca{margin:26px 0 6px;display:flex;gap:0;align-items:stretch;border-bottom:2px solid var(--mm-menta)}
+.busca input{flex:1;border:0;outline:0;padding:12px 2px;font-size:19px;font-weight:300;background:transparent;color:var(--mm-floresta)}
+.busca input::placeholder{color:var(--mm-rotulo)}
+.busca input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.busca button{border:0;background:transparent;color:var(--mm-rotulo);cursor:pointer;padding:0 6px;font-size:13px}
+.dica{font-size:12.5px;color:var(--mm-rotulo);margin-bottom:22px}
+
+/* grade */
+.grade{display:grid;grid-template-columns:var(--lateral) minmax(0,1fr);gap:44px;align-items:start;padding-bottom:40px}
+.filtros{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;padding-right:6px}
+.grupo{padding:16px 0 14px;border-top:1px solid var(--mm-linha)}
+.grupo:first-child{border-top:0;padding-top:4px}
+.grupo h3{font-size:10px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.grupo h3 .mm-rotulo{font-size:10px}
+.opcao{display:flex;align-items:flex-start;gap:9px;padding:3px 0;cursor:pointer;font-size:13.5px;line-height:1.35}
+.opcao input{appearance:none;-webkit-appearance:none;flex:0 0 14px;width:14px;height:14px;margin-top:2px;border:1.5px solid var(--mm-verde-20);background:#fff;cursor:pointer;position:relative}
+.opcao input:checked{background:var(--mm-verde);border-color:var(--mm-verde)}
+.opcao input:checked::after{content:"";position:absolute;left:3.5px;top:.5px;width:3px;height:7px;border:solid #fff;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.opcao input[type=radio]{border-radius:0}
+.opcao .nome{flex:1}
+.opcao .qt{font-variant-numeric:tabular-nums;color:var(--mm-rotulo);font-size:12px;margin-top:1px}
+.opcao.zero{opacity:.42}
+.opcao:hover .nome{color:var(--mm-verde-tinta)}
+.modo{display:flex;gap:0;margin:0 0 10px;border:1px solid var(--mm-linha);width:max-content}
+.modo button{border:0;background:#fff;padding:4px 10px;font-size:12px;cursor:pointer;color:var(--mm-texto)}
+.modo button.ativo{background:var(--mm-verde);color:#fff}
+.filtros select,.filtros input[type=date]{width:100%;border:1px solid var(--mm-linha);background:#fff;padding:7px 8px;border-radius:0;outline:0}
+.filtros select:focus,.filtros input[type=date]:focus{border-color:var(--mm-menta)}
+.periodo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.periodo label{font-size:11px;color:var(--mm-rotulo);display:block;margin-bottom:3px}
+.nota-aux{font-size:11.5px;color:var(--mm-rotulo);margin-top:6px;line-height:1.45}
+
+/* botões (pílula, contorno menta) */
+.botao{border:2px solid var(--mm-menta);background:#fff;color:var(--mm-verde-tinta);border-radius:999px;padding:6px 16px;font-weight:500;font-size:13px;cursor:pointer;white-space:nowrap}
+.botao:hover{background:var(--mm-menta);color:#fff}
+.botao.cheio{background:var(--mm-menta);color:#fff}
+.botao.discreto{border-color:var(--mm-linha);color:var(--mm-texto)}
+.botao.discreto:hover{background:var(--mm-verde-10);color:var(--mm-verde-tinta)}
+
+/* resumo */
+.resumo{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding-bottom:14px;border-bottom:1px solid var(--mm-linha);flex-wrap:wrap}
+.total{display:flex;align-items:baseline;gap:12px}
+.total .n{font-weight:200;font-size:46px;line-height:.9;color:var(--mm-menta);font-variant-numeric:tabular-nums}
+.total .l{font-size:14px}
+.acoes{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.acoes select{border:1px solid var(--mm-linha);padding:6px 8px;background:#fff;border-radius:0}
+.ativos{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0 0}
+.ativos:empty{display:none}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--mm-verde-20);background:var(--mm-verde-10);color:var(--mm-verde-tinta);padding:3px 4px 3px 10px;font-size:12.5px}
+.chip button{border:0;background:transparent;color:var(--mm-verde-tinta);cursor:pointer;font-size:14px;line-height:1;padding:0 4px}
+
+/* lista */
+.lista{list-style:none}
+.item{padding:22px 0 22px 18px;border-bottom:1px solid var(--mm-linha);position:relative}
+.item::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:2px;background:var(--mm-menta)}
+.meta{font-size:10px}
+.meta .mm-rotulo{font-size:10px;letter-spacing:.24em}
+.titulo{margin-top:6px;font-size:18.5px;font-weight:500;color:var(--mm-verde-tinta);line-height:1.3}
+.titulo .classe{font-weight:300;color:var(--mm-texto);font-size:15px}
+.rel{font-size:14px;margin-top:2px}
+.rel .inferida{color:var(--mm-rotulo);font-size:12.5px}
+.pastas{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pasta{font-size:11.5px;font-weight:500;color:var(--mm-verde-tinta);border:1px solid var(--mm-verde-20);padding:2px 8px;background:#fff;cursor:pointer}
+.pasta:hover{border-color:var(--mm-menta)}
+.pasta.aux{color:var(--mm-texto);font-weight:400;border-style:dashed}
+.res{display:inline-block;font-size:12px;font-weight:500;margin-left:8px;color:var(--mm-verde-tinta)}
+.previa{margin-top:10px;font-size:14.5px;max-width:900px}
+.fonte-pdf{margin-top:8px;font-size:12px;color:var(--mm-verde-tinta);font-weight:500}
+.ver{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+mark{background:var(--mm-menta-10);color:var(--mm-floresta);font-weight:500;padding:0 1px}
+.integra{margin-top:18px;max-width:900px}
+.integra h4{font-size:10px;margin:20px 0 8px}
+.integra h4 .mm-rotulo{font-size:10px}
+.integra .texto{white-space:pre-line;font-size:14.5px;text-align:justify;hyphens:auto}
+.vazio{padding:50px 0;font-size:16px}
+.mais{padding:24px 0;text-align:center}
+
+/* pastas em grade (tela inicial) */
+.mapa{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:0;margin:4px 0 26px;border-top:1px solid var(--mm-linha);border-left:1px solid var(--mm-linha)}
+.mapa button{border:0;border-right:1px solid var(--mm-linha);border-bottom:1px solid var(--mm-linha);background:#fff;text-align:left;padding:14px 14px 12px;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:92px}
+.mapa button:hover{background:var(--mm-verde-10)}
+.mapa .q{font-weight:200;font-size:30px;line-height:1;color:var(--mm-verde);font-variant-numeric:tabular-nums}
+.mapa .nm{font-size:13px;line-height:1.3;color:var(--mm-verde-tinta);font-weight:500}
+.mapa-titulo{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;margin-bottom:10px}
+.mapa-titulo .mm-rotulo{font-size:10px}
+
+/* rodapé */
+.rodape{border-top:1px solid var(--mm-linha);padding:22px 0 34px;display:flex;justify-content:space-between;gap:30px;align-items:flex-end;flex-wrap:wrap}
+.rodape p{font-size:12px;color:var(--mm-texto);max-width:820px;line-height:1.55}
+.rodape .mm-assinatura{font-size:9.5px}
+.aviso-copia{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--mm-floresta);color:#fff;padding:9px 18px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+.aviso-copia.on{opacity:1}
+.abrir-filtros{display:none}
+
+@media (max-width:900px){
+  .casco{padding:0 16px}
+  .grade{grid-template-columns:1fr;gap:10px}
+  .filtros{position:static;max-height:none;display:none;border-bottom:1px solid var(--mm-linha);padding-bottom:10px}
+  .filtros.aberto{display:block}
+  .abrir-filtros{display:inline-block;margin-bottom:12px}
+  .abertura h1{font-size:26px}
+  .topo img{width:150px}
+  .topo .mm-rotulo{display:none}
+  .total .n{font-size:38px}
+  .mapa{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mapa button{min-height:84px;padding:12px 10px}
+  .mapa .q{font-size:26px}
+  .mapa .nm{font-size:12px}
+  .busca input{font-size:16px}
+}
+@media print{
+  .filtros,.busca,.dica,.acoes,.ver,.mais,.abrir-filtros,.mapa,.mapa-titulo{display:none!important}
+  .grade{display:block}
+}
+</style>
+</head>
+<body>
+<div class="casco">
+  <header class="topo">
+    <img src="mm/logos/logo-horizontal-cor.svg" alt="Monteiro e Monteiro Advogados Associados">
+    <span class="mm-rotulo">Banco de precedentes · ACP FUNDEF</span>
+  </header>
+
+  <section class="abertura">
+    <h1>Precedentes do TRF1 nos cumprimentos da ACP do FUNDEF</h1>
+    <p>Decisões de 2026 proferidas em execuções da <span class="mm-forte">ACP nº 0050616-27.1999.4.03.6100</span>, organizadas nas pastas do escritório. Filtre por pasta, turma, relator e tipo de decisão, ou pesquise no texto da ementa e da decisão.</p>
+  </section>
+
+  <div class="busca">
+    <input id="q" type="search" placeholder="Pesquisar: palavras, &quot;frase exata&quot;, número do processo" autocomplete="off" aria-label="Pesquisar">
+    <button id="limparq" type="button" title="Limpar pesquisa">limpar</button>
+  </div>
+  <p class="dica">Os termos são combinados (todos devem aparecer); use aspas para frase exata e -termo para excluir. Acentos e maiúsculas são ignorados.</p>
+
+  <button class="botao discreto abrir-filtros" id="abrirFiltros" type="button">Filtros</button>
+  <div class="grade">
+    <aside class="filtros" id="filtros">
+      <div class="grupo">
+        <h3><span class="mm-rotulo">Pastas</span></h3>
+        <div class="modo" id="modoPastas"><button type="button" data-m="qualquer" class="ativo">qualquer uma</button><button type="button" data-m="todas">todas</button></div>
+        <div id="f-pastas"></div>
+      </div>
+      <div class="grupo"><h3><span class="mm-rotulo">Turma</span></h3><div id="f-turma"></div></div>
+      <div class="grupo"><h3><span class="mm-rotulo">Tipo</span></h3><div id="f-tipo"></div></div>
+      <div class="grupo"><h3><span class="mm-rotulo">Relator</span></h3><select id="f-relator"></select></div>
+      <div class="grupo"><h3><span class="mm-rotulo">Resultado do recurso</span></h3><div id="f-resultado"></div></div>
+      <div class="grupo">
+        <h3><span class="mm-rotulo">Período</span></h3>
+        <div class="periodo">
+          <div><label for="f-de">de</label><input type="date" id="f-de"></div>
+          <div><label for="f-ate">até</label><input type="date" id="f-ate"></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <h3><span class="mm-rotulo">Outros temas</span></h3>
+        <div id="f-aux"></div>
+        <p class="nota-aux">Marcadores auxiliares, fora das pastas do escritório.</p>
+      </div>
+      <div class="grupo"><button class="botao discreto" type="button" id="limparTudo">Limpar filtros</button></div>
+    </aside>
+
+    <main>
+      <div class="mapa-titulo" id="mapaTitulo"><span class="mm-rotulo">Pastas do escritório</span></div>
+      <div class="mapa" id="mapa"></div>
+      <div class="resumo">
+        <div class="total"><span class="n" id="total">0</span><span class="l" id="totalL">decisões</span></div>
+        <div class="acoes">
+          <select id="ordem" aria-label="Ordenar">
+            <option value="rec">Mais recentes primeiro</option>
+            <option value="ant">Mais antigas primeiro</option>
+          </select>
+          <button class="botao" type="button" id="copiarLista">Copiar lista</button>
+        </div>
+      </div>
+      <div class="ativos" id="ativos"></div>
+      <ol class="lista" id="lista"></ol>
+      <div class="mais" id="mais"></div>
+    </main>
+  </div>
+
+  <footer class="rodape">
+    <p id="limites"></p>
+    <span class="mm-assinatura">Monteiro e Monteiro Advogados Associados</span>
+  </footer>
+</div>
+<div class="aviso-copia" id="avisoCopia">Copiado</div>
+
+<script id="dados" type="application/json">__DADOS__</script>
+<script>
+(function(){
+"use strict";
+var B = JSON.parse(document.getElementById("dados").textContent);
+var D = B.decisoes, PASTAS = B.pastas, AUX = B.auxiliares;
+var NOME_PASTA = {}; PASTAS.forEach(function(p){NOME_PASTA[p[0]] = p[1];});
+var NOME_AUX = {}; AUX.forEach(function(p){NOME_AUX[p[0]] = p[1];});
+var RESULTADOS = [["provido","Provido"],["parcial","Parcialmente provido"],["desprovido","Desprovido"],["","Outro ou não identificado"]];
+var TURMAS = ["13ª Turma","8ª Turma","7ª Turma","3ª Turma","Órgão não indicado"];
+var POR_PAGINA = 30;
+
+function semAcento(s){return (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();}
+function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+
+D.forEach(function(d){
+  d._txt = semAcento([d.p, d.cl, d.rel, d.t, d.em, d.de, d.vo, d.or].join(" \n "));
+});
+
+var estado = {q:"", pastas:[], modo:"qualquer", turma:[], tipo:[], relator:"", resultado:[], aux:[], de:"", ate:"", ordem:"rec", limite:POR_PAGINA, abertos:{}};
+
+function termos(q){
+  var out = [], re = /(-?)"([^"]+)"|(-?)(\S+)/g, m;
+  while((m = re.exec(q))){
+    var neg = (m[1]||m[3]) === "-", t = semAcento(m[2] || m[4]).trim();
+    if(t && t !== "-") out.push({t:t, neg:neg});
+  }
+  return out;
+}
+
+function passa(d, ignorar){
+  if(ignorar !== "q"){
+    var ts = termos(estado.q);
+    for(var i=0;i<ts.length;i++){
+      var tem = d._txt.indexOf(ts[i].t) >= 0;
+      if(tem === ts[i].neg) return false;
+    }
+  }
+  if(ignorar !== "pastas" && estado.pastas.length){
+    if(estado.modo === "todas"){ if(!estado.pastas.every(function(k){return d.pa[k];})) return false; }
+    else if(!estado.pastas.some(function(k){return d.pa[k];})) return false;
+  }
+  if(ignorar !== "turma" && estado.turma.length && estado.turma.indexOf(d.t) < 0) return false;
+  if(ignorar !== "tipo" && estado.tipo.length && estado.tipo.indexOf(d.tipo) < 0) return false;
+  if(ignorar !== "relator" && estado.relator && d.rel !== estado.relator) return false;
+  if(ignorar !== "resultado" && estado.resultado.length && estado.resultado.indexOf(d.res) < 0) return false;
+  if(ignorar !== "aux" && estado.aux.length && !estado.aux.every(function(k){return d.ax.indexOf(k) >= 0;})) return false;
+  if(ignorar !== "periodo"){
+    if(estado.de && d.o < estado.de.replace(/-/g,"")) return false;
+    if(estado.ate && d.o > estado.ate.replace(/-/g,"")) return false;
+  }
+  return true;
+}
+
+function contar(grupo, chaveDe){
+  var c = {};
+  D.forEach(function(d){
+    if(!passa(d, grupo)) return;
+    [].concat(chaveDe(d)).forEach(function(k){c[k] = (c[k]||0) + 1;});
+  });
+  return c;
+}
+
+function caixas(id, itens, sel, grupo, contagem){
+  var el = document.getElementById(id);
+  el.innerHTML = itens.map(function(it){
+    var n = contagem[it[0]] || 0, marcado = sel.indexOf(it[0]) >= 0;
+    return '<label class="opcao' + (n || marcado ? "" : " zero") + '"><input type="checkbox" data-g="' + grupo + '" value="' + esc(it[0]) + '"' + (marcado ? " checked" : "") + '><span class="nome">' + esc(it[1]) + '</span><span class="qt">' + n + '</span></label>';
+  }).join("");
+}
+
+function desenharFiltros(){
+  var cp = contar("pastas", function(d){return Object.keys(d.pa);});
+  caixas("f-pastas", PASTAS, estado.pastas, "pastas", cp);
+  var ct = contar("turma", function(d){return d.t;});
+  caixas("f-turma", TURMAS.filter(function(t){return D.some(function(d){return d.t === t;});}).map(function(t){return [t,t];}), estado.turma, "turma", ct);
+  caixas("f-tipo", [["Acórdão","Acórdão"],["Monocrática","Monocrática"]], estado.tipo, "tipo", contar("tipo", function(d){return d.tipo;}));
+  caixas("f-resultado", RESULTADOS, estado.resultado, "resultado", contar("resultado", function(d){return d.res;}));
+  caixas("f-aux", AUX, estado.aux, "aux", contar("aux", function(d){return d.ax;}));
+  var cr = contar("relator", function(d){return d.rel;});
+  var rels = Object.keys(D.reduce(function(a,d){a[d.rel]=1;return a;},{})).sort(function(a,b){return (cr[b]||0)-(cr[a]||0) || a.localeCompare(b,"pt");});
+  document.getElementById("f-relator").innerHTML = '<option value="">Todos</option>' + rels.map(function(r){
+    return '<option value="' + esc(r) + '"' + (r === estado.relator ? " selected" : "") + '>' + esc(r) + ' (' + (cr[r]||0) + ')</option>';
+  }).join("");
+  document.querySelectorAll("#modoPastas button").forEach(function(b){b.classList.toggle("ativo", b.getAttribute("data-m") === estado.modo);});
+  // mapa de pastas (sempre com as contagens do filtro atual, sem o filtro de pastas)
+  document.getElementById("mapa").innerHTML = PASTAS.map(function(p){
+    return '<button type="button" data-pasta="' + p[0] + '"><span class="q">' + (cp[p[0]]||0) + '</span><span class="nm">' + esc(p[1]) + '</span></button>';
+  }).join("");
+  var mostrarMapa = !estado.pastas.length;
+  document.getElementById("mapa").style.display = mostrarMapa ? "" : "none";
+  document.getElementById("mapaTitulo").style.display = mostrarMapa ? "" : "none";
+}
+
+function realce(texto, ts){
+  texto = texto || "";
+  var pos = ts.filter(function(t){return !t.neg && t.t.length > 1;}).map(function(t){return t.t;});
+  if(!pos.length) return esc(texto);
+  var norm = semAcentoCharAChar(texto), marcas = [];
+  pos.forEach(function(t){
+    var i = 0;
+    while((i = norm.indexOf(t, i)) >= 0){ marcas.push([i, i + t.length]); i += t.length; }
+  });
+  if(!marcas.length) return esc(texto);
+  marcas.sort(function(a,b){return a[0]-b[0];});
+  var out = "", ult = 0;
+  marcas.forEach(function(m){
+    if(m[0] < ult) return;
+    out += esc(texto.slice(ult, m[0])) + "<mark>" + esc(texto.slice(m[0], m[1])) + "</mark>";
+    ult = m[1];
+  });
+  return out + esc(texto.slice(ult));
+}
+function semAcentoCharAChar(s){
+  var r = "";
+  for(var i=0;i<s.length;i++){ var c = s[i].normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); r += c.length === 1 ? c : s[i].toLowerCase().charAt(0) || " "; }
+  return r;
+}
+
+function previa(d, ts){
+  var base = d.em || d.de || "";
+  var pos = ts.filter(function(t){return !t.neg && t.t.length > 1;});
+  var ini = 0;
+  if(pos.length){
+    var n = semAcento(base), i = n.indexOf(pos[0].t);
+    if(i < 0 && d.de){ base = d.de; n = semAcento(base); i = n.indexOf(pos[0].t); }
+    if(i > 160) ini = base.lastIndexOf(" ", i - 140) + 1;
+  }
+  var trecho = base.slice(ini, ini + 420);
+  var cortado = ini + 420 < base.length;
+  return (ini > 0 ? "… " : "") + realce(trecho.replace(/\s+/g," "), ts) + (cortado ? " …" : "");
+}
+
+function referencia(d){
+  var tipo = d.tipo === "Monocrática" ? "decisão monocrática" : "acórdão";
+  var turma = d.t === "Órgão não indicado" ? "" : d.t + (d.inf ? " (deduzida pelo relator)" : "") + ", ";
+  return "TRF1, " + turma + (d.sig ? d.sig + " " : "") + d.p + ", Rel. " + d.rel + ", " + tipo + " de " + d.d + (d.pdf ? " (fonte: PDF do PJe)" : " (fonte: acervo do CJF)") + ".";
+}
+
+function htmlItem(d, ts){
+  var aberto = !!estado.abertos[d.id];
+  var pastas = Object.keys(d.pa).sort(function(a,b){return ordemPasta[a]-ordemPasta[b];}).map(function(k){return '<span class="pasta" data-pasta="' + k + '">' + esc(NOME_PASTA[k]) + '</span>';}).join("")
+    + d.ax.map(function(k){return '<span class="pasta aux" data-auxi="' + k + '" title="Marcador auxiliar">' + esc(NOME_AUX[k]) + '</span>';}).join("");
+  var res = d.rt || ({provido:"Provido", parcial:"Parcialmente provido", desprovido:"Desprovido"})[d.res] || "";
+  var h = '<li class="item"><div class="meta"><span class="mm-rotulo">' + esc(d.d) + ' · ' + esc(d.t) + ' · ' + esc(d.tipo) + '</span></div>'
+    + '<div class="titulo">' + (d.sig ? esc(d.sig) + " " : "") + realce(d.p, ts) + ' <span class="classe">' + esc(d.cln) + '</span></div>'
+    + '<div class="rel">' + realce(d.rel, ts) + (d.inf ? ' <span class="inferida">· turma deduzida pelo relator</span>' : "") + (res ? '<span class="res">· ' + esc(res) + '</span>' : "") + '</div>'
+    + (pastas ? '<div class="pastas">' + pastas + '</div>' : "")
+    + (d.pdf ? '<div class="fonte-pdf">' + esc(d.f) + (d.or ? ' · ' + esc(d.or) : "") + '</div>' : "")
+    + (aberto ? "" : '<div class="previa">' + previa(d, ts) + '</div>')
+    + '<div class="ver"><button class="botao discreto" type="button" data-abrir="' + esc(d.id) + '">' + (aberto ? "Recolher" : "Ver íntegra") + '</button><button class="botao discreto" type="button" data-ref="' + esc(d.id) + '">Copiar referência</button></div>';
+  if(aberto){
+    h += '<div class="integra">';
+    if(d.em) h += '<h4><span class="mm-rotulo">Ementa</span></h4><div class="texto">' + realce(d.em, ts) + '</div>';
+    if(d.de) h += '<h4><span class="mm-rotulo">' + (d.tipo === "Monocrática" ? "Decisão" : "Certidão de julgamento") + '</span></h4><div class="texto">' + realce(d.de, ts) + '</div>';
+    if(d.vo) h += '<h4><span class="mm-rotulo">Voto</span></h4><div class="texto">' + realce(d.vo, ts) + '</div>';
+    h += '<h4><span class="mm-rotulo">Fonte</span></h4><div class="texto">' + esc(d.f) + (d.dn ? '. Data indicada: ' + esc(d.dn) : (d.pdf ? "" : '. Data do acervo do CJF; pode diferir da data da sessão')) + '.</div>';
+    h += '</div>';
+  }
+  return h + '</li>';
+}
+var ordemPasta = {}; PASTAS.forEach(function(p,i){ordemPasta[p[0]] = i;});
+
+var atuais = [];
+function desenharLista(){
+  var ts = termos(estado.q);
+  atuais = D.filter(function(d){return passa(d);});
+  atuais.sort(function(a,b){return estado.ordem === "rec" ? (b.o.localeCompare(a.o) || a.p.localeCompare(b.p)) : (a.o.localeCompare(b.o) || a.p.localeCompare(b.p));});
+  document.getElementById("total").textContent = atuais.length;
+  document.getElementById("totalL").textContent = (atuais.length === 1 ? "decisão" : "decisões") + (atuais.length === D.length ? "" : " de " + D.length);
+  var lista = document.getElementById("lista");
+  if(!atuais.length){
+    lista.innerHTML = '<li class="vazio">Nenhuma decisão atende aos filtros. Retire um filtro ou um termo da pesquisa.</li>';
+    document.getElementById("mais").innerHTML = "";
+  } else {
+    lista.innerHTML = atuais.slice(0, estado.limite).map(function(d){return htmlItem(d, ts);}).join("");
+    var resta = atuais.length - estado.limite;
+    document.getElementById("mais").innerHTML = resta > 0 ? '<button class="botao" type="button" id="verMais">Mostrar mais ' + Math.min(resta, POR_PAGINA) + ' de ' + resta + '</button>' : "";
+  }
+  desenharAtivos();
+}
+
+function desenharAtivos(){
+  var c = [];
+  if(estado.q) c.push(["q", "", "Pesquisa: " + estado.q]);
+  estado.pastas.forEach(function(k){c.push(["pastas", k, NOME_PASTA[k]]);});
+  if(estado.pastas.length > 1) c.push(["modo", "", estado.modo === "todas" ? "Todas as pastas marcadas" : "Qualquer pasta marcada"]);
+  estado.turma.forEach(function(k){c.push(["turma", k, k]);});
+  estado.tipo.forEach(function(k){c.push(["tipo", k, k]);});
+  if(estado.relator) c.push(["relator", "", estado.relator]);
+  estado.resultado.forEach(function(k){c.push(["resultado", k, (RESULTADOS.filter(function(r){return r[0]===k;})[0]||["",k])[1]]);});
+  estado.aux.forEach(function(k){c.push(["aux", k, NOME_AUX[k]]);});
+  if(estado.de) c.push(["de", "", "A partir de " + estado.de.split("-").reverse().join("/")]);
+  if(estado.ate) c.push(["ate", "", "Até " + estado.ate.split("-").reverse().join("/")]);
+  document.getElementById("ativos").innerHTML = c.filter(function(x){return x[0] !== "modo";}).map(function(x){
+    return '<span class="chip">' + esc(x[2]) + '<button type="button" title="Retirar" data-tirar="' + x[0] + '" data-v="' + esc(x[1]) + '">×</button></span>';
+  }).join("");
+}
+
+function tudo(){ desenharFiltros(); desenharLista(); }
+
+function alternar(lista, v){ var i = lista.indexOf(v); if(i >= 0) lista.splice(i,1); else lista.push(v); }
+
+document.addEventListener("change", function(e){
+  var t = e.target, g = t.getAttribute("data-g");
+  if(g){ alternar(estado[g], t.value); estado.limite = POR_PAGINA; tudo(); return; }
+  if(t.id === "f-relator"){ estado.relator = t.value; estado.limite = POR_PAGINA; tudo(); }
+  if(t.id === "f-de"){ estado.de = t.value; tudo(); }
+  if(t.id === "f-ate"){ estado.ate = t.value; tudo(); }
+  if(t.id === "ordem"){ estado.ordem = t.value; desenharLista(); }
+});
+
+var espera;
+document.getElementById("q").addEventListener("input", function(e){
+  clearTimeout(espera);
+  espera = setTimeout(function(){ estado.q = e.target.value.trim(); estado.limite = POR_PAGINA; tudo(); }, 160);
+});
+
+document.addEventListener("click", function(e){
+  var t = e.target.closest("button, .pasta");
+  if(!t) return;
+  if(t.id === "limparq"){ document.getElementById("q").value = ""; estado.q = ""; tudo(); return; }
+  if(t.id === "limparTudo"){ limparTudo(); return; }
+  if(t.id === "verMais"){ estado.limite += POR_PAGINA; desenharLista(); return; }
+  if(t.id === "copiarLista"){ copiar(listaTexto()); return; }
+  if(t.id === "abrirFiltros"){ document.getElementById("filtros").classList.toggle("aberto"); return; }
+  var m = t.getAttribute("data-m");
+  if(m){ estado.modo = m; tudo(); return; }
+  var pasta = t.getAttribute("data-pasta");
+  if(pasta){ if(estado.pastas.indexOf(pasta) < 0) estado.pastas.push(pasta); estado.limite = POR_PAGINA; tudo(); window.scrollTo({top: document.querySelector(".resumo").getBoundingClientRect().top + window.scrollY - 16}); return; }
+  var auxi = t.getAttribute("data-auxi");
+  if(auxi){ if(estado.aux.indexOf(auxi) < 0) estado.aux.push(auxi); tudo(); return; }
+  var ab = t.getAttribute("data-abrir");
+  if(ab){ estado.abertos[ab] = !estado.abertos[ab]; desenharLista(); return; }
+  var ref = t.getAttribute("data-ref");
+  if(ref){ copiar(referencia(D.filter(function(d){return d.id === ref;})[0])); return; }
+  var tirar = t.getAttribute("data-tirar");
+  if(tirar){
+    var v = t.getAttribute("data-v");
+    if(tirar === "q"){ estado.q = ""; document.getElementById("q").value = ""; }
+    else if(tirar === "relator") estado.relator = "";
+    else if(tirar === "de" || tirar === "ate"){ estado[tirar] = ""; document.getElementById("f-" + tirar).value = ""; }
+    else alternar(estado[tirar], v);
+    tudo();
+  }
+});
+
+function limparTudo(){
+  estado.q = ""; estado.pastas = []; estado.turma = []; estado.tipo = []; estado.relator = ""; estado.resultado = []; estado.aux = []; estado.de = ""; estado.ate = ""; estado.modo = "qualquer"; estado.limite = POR_PAGINA;
+  document.getElementById("q").value = ""; document.getElementById("f-de").value = ""; document.getElementById("f-ate").value = "";
+  tudo();
+}
+
+function listaTexto(){
+  var cab = "Precedentes do TRF1 (ACP FUNDEF) — " + atuais.length + (atuais.length === 1 ? " decisão" : " decisões");
+  var filtros = Array.prototype.map.call(document.querySelectorAll("#ativos .chip"), function(c){return c.firstChild.textContent;});
+  if(filtros.length) cab += "\nFiltros: " + filtros.join("; ");
+  return cab + "\n\n" + atuais.map(function(d, i){
+    return (i+1) + ". " + referencia(d) + (Object.keys(d.pa).length ? " Pastas: " + Object.keys(d.pa).sort(function(a,b){return ordemPasta[a]-ordemPasta[b];}).map(function(k){return NOME_PASTA[k];}).join("; ") + "." : "");
+  }).join("\n");
+}
+
+function copiar(texto){
+  function ok(){ var a = document.getElementById("avisoCopia"); a.classList.add("on"); setTimeout(function(){a.classList.remove("on");}, 1300); }
+  function alternativa(){
+    var ta = document.createElement("textarea"); ta.value = texto; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); ok(); } catch(err) {}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(texto).then(ok, alternativa); } else alternativa();
+}
+
+document.getElementById("limites").innerHTML = B.limites;
+var datas = D.map(function(d){return d.o;}).sort();
+function iso(o){return o.slice(0,4) + "-" + o.slice(4,6) + "-" + o.slice(6,8);}
+["f-de","f-ate"].forEach(function(id){ var el = document.getElementById(id); el.min = iso(datas[0]); el.max = iso(datas[datas.length-1]); });
+tudo();
+window.__buscador = {estado: estado, atuais: function(){return atuais;}, tudo: tudo, D: D};
+})();
+</script>
+</body>
+</html>

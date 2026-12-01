@@ -1,0 +1,61 @@
+{
+  "_leia": "Revisão manual da classificação. 'incluir' e 'excluir' por pasta (ids da base); 'notas' por decisão e pasta. Para corrigir: edite este arquivo e rode gerar_buscador.py.",
+  "incluir": {
+    "ajuste": [
+      "PDF:1016625-19.2026.4.01.0000", "PDF:1034146-79.2023.4.01.0000",
+      "TRF1:283964", "TRF1:300509", "TRF1:297867", "TRF1:291053", "TRF1:291288",
+      "TRF1:285085", "TRF1:297722", "TRF1:297705"
+    ],
+    "art104": [
+      "TRF1:297729", "TRF1:297047", "TRF1:305807", "TRF1:1198537", "TRF1:1169127", "TRF1:297441",
+      "TRF1:1186328", "TRF1:285010", "TRF1:1209010", "TRF1:1191232", "TRF1:288789", "TRF1:1169160"
+    ],
+    "renuncia": ["TRF1:300599"],
+    "extrapolacao": [
+      "PDF:1034146-79.2023.4.01.0000", "TRF1:300509", "TRF1:306069", "TRF1:1211186", "TRF1:1193657", "TRF1:1211526"
+    ],
+    "equidade": ["TRF1:290959", "TRF1:282861"],
+    "supressao": [
+      "TRF1:297726", "TRF1:1150155", "TRF1:306069", "TRF1:1208415", "TRF1:290298", "TRF1:1211526", "TRF1:1211514"
+    ],
+    "nt07": ["TRF1:285085", "PDF:1034146-79.2023.4.01.0000"],
+    "coisa_julgada": ["PDF:1034146-79.2023.4.01.0000", "PDF:1016625-19.2026.4.01.0000"]
+  },
+  "excluir": {
+    "art104": ["TRF1:284989"]
+  },
+  "notas": {
+    "PDF:1016625-19.2026.4.01.0000": {
+      "ajuste": "Decisão representativa da pasta. Correção monetária desde o vencimento de cada parcela mensal repassada a menor (Tema 1.326/STJ), e não a partir do último ajuste anual; vedada a compensação de repasses a maior entre competências distintas (encontro de contas) sem previsão no título.",
+      "coisa_julgada": "O encontro de contas entre exercícios não previsto no título viola os limites objetivos da coisa julgada."
+    },
+    "PDF:1034146-79.2023.4.01.0000": {
+      "extrapolacao": "Decisão representativa da pasta. O acórdão do agravo examinou o destaque de honorários contratuais sem impugnação específica da União; os EDcl do Município excluíram o capítulo por ultrapassar a matéria devolvida.",
+      "ajuste": "EDcl da União rejeitados quanto ao termo inicial da correção monetária (pretensão de rediscutir o julgado).",
+      "destaque": "O capítulo sobre o destaque foi excluído do acórdão por não ter sido devolvido no agravo da União.",
+      "coisa_julgada": "Os critérios jurídicos do título não podem ser rediscutidos no cumprimento de sentença; ato administrativo superveniente não modifica os parâmetros do título transitado em julgado.",
+      "nt07": "Mantido o afastamento da Nota Técnica n. 07/2018; rejeitado o pedido da União de definição da receita prevista como critério do VMAA."
+    },
+    "TRF1:283964": {"ajuste": "Rejeita a correção monetária apenas após o ajuste anual do FUNDEF; agravo da União desprovido."},
+    "TRF1:300509": {
+      "ajuste": "Não conhece da insurgência da União sobre o critério de atualização, por falta de dialeticidade. A decisão de origem, transcrita, fixou correção mensal e determinou encontro de contas.",
+      "extrapolacao": "Não conhecimento parcial do agravo da União (destaque e atualização) por ausência de impugnação específica dos fundamentos da decisão recorrida."
+    },
+    "TRF1:297867": {"ajuste": "Mantém a correção desde a data de cada parcela devida, afastando o termo inicial no último ajuste do exercício."},
+    "TRF1:291053": {"ajuste": "Em sentido diverso: mantém a dedução de valores negativos dos períodos em que o repasse superou o devido, por entender que não altera o título (critério de liquidação)."},
+    "TRF1:291288": {"ajuste": "Rejeita o termo inicial da correção no último ajuste anual das contas do FUNDEF."},
+    "TRF1:285085": {"ajuste": "Reforma a decisão que fixara a correção apenas após o ajuste anual; atualização desde cada repasse a menor.", "nt07": "Afasta a Nota Técnica n. 07/2018 e a receita prevista adotadas na origem."},
+    "TRF1:297722": {"ajuste": "Rejeita a atualização apenas a partir do último ajuste anual do FUNDEF."},
+    "TRF1:297705": {"ajuste": "Controvérsia restrita ao termo inicial da correção; mantida a atualização mensal."},
+    "TRF1:300599": {"renuncia": "Decisão representativa da pasta. A renúncia à execução em outro cumprimento de sentença, embora não homologada naquele juízo, basta para afastar a alegada cumulação de execuções, dada a ciência inequívoca da União e do MPF."},
+    "TRF1:306069": {"extrapolacao": "Matéria não deduzida antes: inovação recursal e supressão de instância."},
+    "TRF1:1211186": {"extrapolacao": "Examina a alegada violação à dialeticidade no recurso da União."},
+    "TRF1:1193657": {"extrapolacao": "Examina o conhecimento da apelação diante da alegada ausência de impugnação específica aos fundamentos da sentença."},
+    "TRF1:1211526": {"extrapolacao": "Examina nulidade por suposta violação à dialeticidade e o exame de temas não apreciados na origem."},
+    "TRF1:290959": {"equidade": "Examina a fixação de honorários por equidade (art. 85, § 8º, do CPC) em lugar dos percentuais do § 3º."},
+    "TRF1:282861": {"equidade": "Pedido de fixação de honorários por equidade deduzido em embargos de declaração, com efeitos modificativos."},
+    "TRF1:1209010": {"art104": "O ajuizamento de ação individual configura renúncia aos efeitos do título coletivo apenas na extensão da pretensão deduzida individualmente."},
+    "TRF1:305807": {"art104": "Ação individual com ciência inequívoca da ação coletiva e sem pedido de suspensão: renúncia aos efeitos da coisa julgada coletiva (tutela recursal)."},
+    "TRF1:297047": {"art104": "Não há opt-out (art. 104 do CDC) quando a ação individual versa sobre período diverso do abrangido pela coletiva."}
+  }
+}

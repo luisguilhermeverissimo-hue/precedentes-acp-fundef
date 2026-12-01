@@ -1,0 +1,272 @@
+19/10/2026
+Número: 1016625-19.2026.4.01.0000
+ 
+ 
+Classe: AGRAVO DE INSTRUMENTO 
+ Órgão julgador colegiado: 8ª Turma 
+ Órgão julgador: Gab. 23 - DESEMBARGADORA FEDERAL IVANI LUZ 
+ Última distribuição : 06/05/2026 
+ Valor da causa: R$ 38.523.692,00 
+ Processo referência: 0069020-39.2016.4.01.3400 
+ Assuntos: Contribuições Especiais, FUNDEB/FUNDEF/Fundo de Manutenção e Desenvolvimento do
+Ensino Fundamental e de Valorização do Magist 
+ Objeto do processo: 199961000506160 (506162719994036100) - ACP 
+ Nível de Sigilo: 0 (Público) 
+ Justiça gratuita? NÃO 
+ Pedido de liminar ou antecipação de tutela? SIM
+ 
+ 
+Tribunal (2º grau) e Turmas Recursais e Regional dos Juizados
+PJe - Processo Judicial Eletrônico
+Partes
+Advogados
+UNIÃO FEDERAL (AGRAVANTE)
+MUNICIPIO DE SOLONOPOLE (AGRAVADO)
+BRUNO ROMERO PEDROSA MONTEIRO (ADVOGADO)
+Documentos
+Id.
+Data da
+Assinatura
+Documento
+Tipo
+4690723
+72
+09/10/2026
+15:04
+Acórdão
+Acórdão
+
+JUSTIÇA FEDERAL  
+Tribunal Regional Federal da 1ª Região 
+PROCESSO: 1016625-19.2026.4.01.0000  PROCESSO REFERÊNCIA: 0069020-39.2016.4.01.3400
+CLASSE: AGRAVO DE INSTRUMENTO (202) 
+POLO ATIVO: UNIÃO FEDERAL 
+ 
+POLO PASSIVO:MUNICIPIO DE SOLONOPOLE 
+REPRESENTANTES POLO PASSIVO: BRUNO ROMERO PEDROSA MONTEIRO - PE11338-A 
+RELATOR(A):IVANI SILVA DA LUZ
+ 
+ PODER JUDICIÁRIO
+Tribunal Regional Federal da 1ª Região  
+Gab. 23 - DESEMBARGADORA FEDERAL IVANI LUZ  
+Processo Judicial Eletrônico
+AGRAVO DE INSTRUMENTO (202)  n. 1016625-19.2026.4.01.0000
+R E L A T Ó R I O
+O(A) EXMO(A). SR(A). DESEMBARGADOR(A) FEDERAL IVANI SILVA DA LUZ 
+(RELATOR(A)):
+            
+Trata-se de Agravo de Instrumento interposto pela UNIÃO em face de decisão proferida nos 
+autos do cumprimento de sentença n. 0069020-39.2016.4.01.3400, promovido pelo MUNICÍPIO DE 
+SOLONÓPOLE/CE, decorrente do título executivo formado na Ação Civil Pública n. 1999.61.00.050616-0 
+(0050616-27.1999.4.03.6100), relativa à complementação de recursos do FUNDEF.
+Sustenta a União, em síntese: a) que o VMAA deve ser calculado com base na previsão da 
+receita total do Fundo, mediante aplicação da Nota Técnica n. 07/2018/CONJUR-MEC, e não com base na 
+receita efetivamente arrecadada; b) que a correção monetária das diferenças apuradas mensalmente deve 
+incidir somente a partir da data do último ajuste anual do FUNDEF relativo a cada exercício, e não desde cada 
+repasse realizado a menor; e c) que deve ser realizado encontro de contas, considerando-se eventuais 
+repasses efetuados a maior em períodos ou exercícios financeiros pretéritos na apuração do montante devido. 
+Requer, ao final, a concessão de efeito suspensivo e o provimento do recurso para determinar a aplicação da 
+Nota Técnica n. 07/2018/CONJUR-MEC, com utilização da receita prevista no cálculo do VMAA; estabelecer 
+como termo inicial da correção monetária a data do último ajuste anual do FUNDEF; e determinar a realização 
+do encontro de contas.
+Em contrarrazões, o Município de Solonópole/CE defende a manutenção da decisão agravada, 
+sustentando a utilização da receita efetivamente arrecadada, a incidência da correção monetária desde cada 
+repasse mensal realizado a menor e a impossibilidade de compensação entre exercícios distintos, requerendo o 
+Num. 469072372 - Pág. 1
+Documento id 469072372 - Acórdão
+Assinado eletronicamente por: IVANI SILVA DA LUZ - 09/10/2026 15:04:51
+https://pje2g.trf1.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26100912273100000000433613774
+Número do documento: 26100912273100000000433613774
+
+indeferimento do efeito suspensivo e o desprovimento do agravo.
+ 
+ 
+ PODER JUDICIÁRIO 
+Processo Judicial Eletrônico 
+Tribunal Regional Federal da 1ª Região 
+Gab. 23 - DESEMBARGADORA FEDERAL IVANI LUZ
+AGRAVO DE INSTRUMENTO (202)  n. 1016625-19.2026.4.01.0000
+V O T O
+O(A) EXMO(A). SR(A). DESEMBARGADOR(A) FEDERAL IVANI SILVA DA LUZ 
+(RELATOR(A)):
+            
+O agravo de instrumento preenche os requisitos intrínsecos e extrínsecos de admissibilidade, 
+razão pela qual se impõe o conhecimento do recurso. 
+A controvérsia devolvida a esta Corte cinge-se à verificação: a) do cálculo do VMAA com base 
+na previsão da receita total do Fundo, mediante aplicação da Nota Técnica n. 07/2018/CONJUR-MEC, e não 
+com base na receita efetivamente arrecadada; b) da correção monetária das diferenças apuradas mensalmente 
+deve incidir somente a partir da data do último ajuste anual do FUNDEF relativo a cada exercício, e não desde 
+cada repasse realizado a menor; e c) se deve ser realizado encontro de contas, considerando-se eventuais 
+repasses efetuados a maior em períodos ou exercícios financeiros pretéritos na apuração do montante devido.
+Passo à análise das insurgências recursais.
+1) Do cálculo do VMAA com base na previsão da receita total do Fundo, mediante 
+aplicação da Nota Técnica n. 07/2018/CONJUR-MEC
+A controvérsia encontra-se definitivamente pacificada pelos Tribunais Superiores. O STJ, no 
+Tema 322, firmou entendimento de que o Valor Mínimo Anual por Aluno (VMAA) deve ser calculado com base 
+na média nacional, enquanto o STF, no Tema 416, reconheceu o dever da União de complementar os recursos 
+quando adotado critério diverso. Assim, a sentença recorrida está em plena consonância com a jurisprudência 
+vinculante, razão pela qual deve ser mantida nesse ponto.
+No mesmo sentido, esta 8.ª Turma tem reiteradamente aplicado os Temas 322/STJ e 416/STF 
+em demandas relativas à complementação do FUNDEF. 
+ADMINISTRATIVO. FUNDEF. VALOR MÍNIMO ANUAL POR ALUNO (VMAA). FIXAÇÃO. 
+CRITÉRIO DE CÁLCULO. MÉDIA NACIONAL. SENTENÇA MANTIDA. 1. A controvérsia dos autos 
+trata da fixação do Valor Mínimo Anual por Aluno (VMAA) no âmbito do FUNDEF, no ano de 2006, 
+em valor inferior ao mínimo legal, o que causou prejuízo ao Município. 2. No que diz respeito à 
+prescrição, o Superior Tribunal de Justiça STJ, ao apreciar, sob o regime dos recursos repetitivos, 
+o REsp 1.251.993, firmou tese no sentido de que "Aplica-se o prazo prescricional quinquenal - 
+previsto do Decreto 20.910/32 - nas ações indenizatórias ajuizadas contra a Fazenda Pública, em 
+detrimento do prazo trienal contido do Código Civil de 2002." No caso dos autos, pretende o 
+Num. 469072372 - Pág. 2
+Documento id 469072372 - Acórdão
+Assinado eletronicamente por: IVANI SILVA DA LUZ - 09/10/2026 15:04:51
+https://pje2g.trf1.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26100912273100000000433613774
+Número do documento: 26100912273100000000433613774
+
+município o pagamento da complementação da transferência dos recursos do Fundo de 
+Manutenção e Desenvolvimento do Ensino Fundamental e Valorização do Magistério - FUNDEF, 
+correspondente à diferença entre o valor mínimo definido nos termos do art. 6°, §1°, da Lei 9424/96, 
+e o montante repassado a menor desde o ano de 2000.Tendo a presente ação sido ajuizada em 
+novembro de 2010, estão prescritas as diferenças pleiteadas anteriores a novembro de 2005 3. A 
+matéria foi pacificada pela jurisprudência, sendo que o Superior Tribunal de Justiça, ao julgar o 
+Tema Repetitivo 322 (REsp 1101015/BA), fixou que o critério para o cálculo do VMAA deve levar em 
+consideração a média nacional, nos termos do art. 6º, § 1º, da Lei 9.424/96. 4. O Decreto 2.264/97, 
+ao estabelecer a média regional como critério para fixação do VMAA, exorbitou seu poder 
+regulamentar, contrariando o que determina a Lei 9.424/96. 5. O Supremo Tribunal Federal, no 
+julgamento da ACO 648/BA, ratificou a tese de que a complementação devida pela União ao 
+FUNDEF deve ser calculada com base na média nacional, mantendo a vinculação dos valores a 
+serem repassado à educação. 6. A sentença apelada deve ser mantida, reconhecendo o direito do 
+Município às diferenças devidas, respeitada a sistemática de precatórios. 7. Apelação e remessa 
+necessária desprovidas.(AC 0052247-26.2010.4.01.3400, JUIZ FEDERAL ÁVIO MOZAR JOSÉ 
+FERRAZ DE NOVAES, TRF1 - OITAVA TURMA, PJe 18/06/2025 PAG.) 
+2) Da correção monetária
+O Superior Tribunal de Justiça, ao julgar o Tema 1.326 dos recursos repetitivos, firmou 
+orientação no sentido de que a atualização das diferenças decorrentes da complementação da União ao 
+FUNDEF deve observar a incidência da correção monetária sobre cada parcela mensal inadimplida, desde o 
+respectivo vencimento. Tese firmada: 
+O prazo prescricional da pretensão de cobrança de complementação de recursos relativos ao Valor 
+Mínimo Anual por Aluno (VMAA), repassado ao FUNDEB/FUNDEF, deve ser apurado mês a mês, e 
+não anualmente, por cuidar de hipótese de relação de trato sucessivo, que se renova mensalmente, 
+não havendo falar de prescrição do próprio fundo de direito, mas apenas das parcelas relativas ao 
+quinquênio que precedeu a propositura da ação.
+Não se mostra compatível com essa orientação a adoção de metodologia que promova a 
+atualização global do montante devido a partir de marco temporal único ou que deixe de considerar o 
+vencimento individual de cada parcela. 
+Assim, a apuração do débito deve observar a individualização das diferenças mensais 
+verificadas no período abrangido pelo título executivo, aplicando-se a atualização monetária desde o 
+vencimento de cada prestação, em estrita observância ao entendimento firmado pelo STJ e às diretrizes 
+constantes do Manual de Cálculos da Justiça Federal. 
+3) Encontro de contas. Impossibilidade de compensação de valores pagos a maior em 
+competências distintas
+A União insurge-se, por fim, contra o afastamento do denominado encontro de contas, 
+sustentando que eventuais valores repassados a maior devem ser considerados na apuração do montante 
+devido, sob pena de enriquecimento sem causa do Município.
+A pretensão igualmente não comporta acolhimento nos moldes em que formulada.
+Segundo consignado na decisão agravada, o título executivo não contém autorização para 
+compensação de créditos entre competências distintas. Também não se identificou, no art. 6º da Lei nº 
+9.424/1996, fundamento para a compensação pretendida.
+Aplicando-se a ratio decidendi do Tema 1326/STJ, cada competência mensal constitui uma 
+unidade autônoma de débito. O inadimplemento em determinado mês aperfeiçoa a mora e gera crédito próprio 
+Num. 469072372 - Pág. 3
+Documento id 469072372 - Acórdão
+Assinado eletronicamente por: IVANI SILVA DA LUZ - 09/10/2026 15:04:51
+https://pje2g.trf1.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26100912273100000000433613774
+Número do documento: 26100912273100000000433613774
+
+e independente em favor do Município. A Lei nº 9.424/1996 e o título executivo da ACP não autorizam a 
+compensação transversal interexercícios. Assim, eventual saldo positivo em um período não abate a dívida 
+decorrente do repasse insuficiente em outro, devendo ser mantida a higidez da coisa julgada e a apuração 
+isolada dos repasses a menor. 
+A execução deve permanecer adstrita aos limites objetivos do título judicial. A fase de 
+cumprimento de sentença destina-se à concretização da obrigação definitivamente reconhecida, não sendo 
+possível introduzir, por ocasião da apuração do quantum debeatur, mecanismo extintivo ou modificativo que 
+não encontre suporte no próprio título ou na disciplina jurídica aplicável.
+O título executivo oriundo da Ação Civil Pública nº 0050616-27.1999.4.03.6100 reconheceu o 
+direito dos Municípios às diferenças decorrentes da complementação da União ao FUNDEF, apuradas segundo 
+o VMAA devido, sem prever compensação ou abatimento entre exercícios financeiros distintos.
+A invocação genérica da vedação ao enriquecimento sem causa não é suficiente para criar 
+mecanismo compensatório não previsto no título executivo. Antes de representar enriquecimento do exequente, 
+a observância dos limites da coisa julgada constitui pressuposto do próprio cumprimento da sentença.
+Por conseguinte, inexistindo, nos elementos trazidos ao recurso, demonstração de fundamento 
+no título executivo ou na disciplina legal indicada pelas partes que autorize a compensação entre competências 
+distintas, deve ser preservada a decisão recorrida.
+Mantém-se, portanto, o afastamento da compensação ou abatimento de valores eventualmente 
+pagos a maior pela União em competências distintas, sem prejuízo, naturalmente, da consideração dos 
+pagamentos efetivamente realizados na própria apuração da obrigação correspondente, nos estritos limites do 
+título executivo.
+Ante o exposto, NEGO PROVIMENO ao agravo de instrumento da União.
+Intimem-se.
+Brasília, 07 de outubro de 2026.
+ 
+IVANI SILVA DA LUZ
+Desembargadora Federal Relatora
+  
+ 
+ PODER JUDICIÁRIO  
+Tribunal Regional Federal da 1ª Região  
+Gab. 23 - DESEMBARGADORA FEDERAL IVANI LUZ  
+Num. 469072372 - Pág. 4
+Documento id 469072372 - Acórdão
+Assinado eletronicamente por: IVANI SILVA DA LUZ - 09/10/2026 15:04:51
+https://pje2g.trf1.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26100912273100000000433613774
+Número do documento: 26100912273100000000433613774
+
+Processo Judicial Eletrônico
+PROCESSO: 1016625-19.2026.4.01.0000  PROCESSO REFERÊNCIA: 0069020-39.2016.4.01.3400 
+CLASSE: AGRAVO DE INSTRUMENTO (202)
+POLO ATIVO: UNIÃO FEDERAL
+POLO PASSIVO:MUNICIPIO DE SOLONOPOLE 
+REPRESENTANTES POLO PASSIVO: BRUNO ROMERO PEDROSA MONTEIRO - PE11338-A 
+RELATOR: IVANI SILVA DA LUZ 
+E M E N T A
+ 
+DIREITO ADMINISTRATIVO E PROCESSUAL CIVIL. AGRAVO DE INSTRUMENTO. CUMPRIMENTO DE 
+SENTENÇA. COMPLEMENTAÇÃO DE RECURSOS DO FUNDEF. CRITÉRIO DE CÁLCULO DO VMAA. 
+CORREÇÃO MONETÁRIA. ENCONTRO DE CONTAS. RECURSO DESPROVIDO.
+I. CASO EM EXAME
+1. Agravo de instrumento da União contra decisão proferida em cumprimento de sentença. O Município de 
+Solonópole promove a execução. O título executivo decorre da Ação Civil Pública n. 1999.61.00.050616-0. O 
+objeto do cumprimento de sentença é a complementação de recursos do FUNDEF. A União requer o cálculo do 
+Valor Mínimo Anual por Aluno (VMAA) com base na previsão da receita total do fundo. A União pede a 
+incidência da correção monetária a partir do último ajuste anual. A União pleiteia a realização de encontro de 
+contas.
+II. QUESTÃO EM DISCUSSÃO
+2. Há três questões em discussão: (i) saber se o cálculo do VMAA deve observar a previsão da receita total do 
+fundo ou a média nacional; (ii) saber se a correção monetária incide a partir do último ajuste anual ou a partir de 
+cada repasse mensal a menor; e (iii) saber se é possível a compensação de valores repassados a maior pela 
+União em competências financeiras distintas.
+III. RAZÕES DE DECIDIR
+3. A jurisprudência estabelece o cálculo do VMAA com base na média nacional. O Superior Tribunal de Justiça 
+fixou a tese no Tema 322. O Supremo Tribunal Federal reconheceu o dever de complementação no Tema 416. 
+A decisão agravada observa os referidos precedentes.
+4. A correção monetária incide sobre cada parcela mensal inadimplida desde o respectivo vencimento. O 
+Superior Tribunal de Justiça firmou essa orientação no Tema 1.326. A adoção de marco temporal único anual 
+contraria essa diretriz. A apuração do débito exige a individualização das diferenças mensais.
+5. O título executivo não autoriza a compensação de créditos entre competências distintas. A Lei nº 9.424/1996 
+não prevê o encontro de contas transversal. A fase de cumprimento de sentença impede a modificação dos 
+limites objetivos da coisa julgada. A invocação da vedação ao enriquecimento sem causa não cria mecanismo 
+compensatório não previsto no título judicial.
+IV. DISPOSITIVO E TESE
+6. Recurso desprovido.
+Tese de julgamento: "1. O cálculo do Valor Mínimo Anual por Aluno no âmbito do FUNDEF observa a média 
+nacional; 2. A correção monetária incide sobre cada parcela mensal repassada a menor a partir do respectivo 
+vencimento; 3. É vedada a compensação de valores repassados a maior pela União em competências distintas 
+na fase de cumprimento de sentença sem expressa previsão no título executivo."
+ 
+ 
+ACÓRDÃO 
+ 
+Num. 469072372 - Pág. 5
+Documento id 469072372 - Acórdão
+Assinado eletronicamente por: IVANI SILVA DA LUZ - 09/10/2026 15:04:51
+https://pje2g.trf1.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26100912273100000000433613774
+Número do documento: 26100912273100000000433613774
+
+Decide a Oitava Turma do Tribunal Regional Federal da 1ª Região, por unanimidade, NEGAR 
+PROVIMENTO ao Agravo de Instrumento da União, nos termos do voto da Relatora.
+ 
+ 
+Num. 469072372 - Pág. 6
+Documento id 469072372 - Acórdão
+Assinado eletronicamente por: IVANI SILVA DA LUZ - 09/10/2026 15:04:51
+https://pje2g.trf1.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26100912273100000000433613774
+Número do documento: 26100912273100000000433613774
