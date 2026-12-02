@@ -9,6 +9,7 @@ O buscador é um único arquivo HTML, que funciona sem internet e sem servidor: 
 - Filtra por pasta (qualquer uma ou todas as marcadas), turma, relator, tipo de decisão (acórdão ou monocrática), resultado do recurso e período.
 - Pesquisa no texto da ementa, da decisão e do voto, sem distinguir acentos e maiúsculas: termos combinados, "frase exata" entre aspas e `-termo` para excluir.
 - Mostra a íntegra disponível de cada decisão e copia a referência de uma decisão ou a lista das decisões filtradas.
+- "Ver pdf" abre a certidão da publicação no DJEN, em PDF, quando a publicação traz o texto da decisão. Em 02/12/2026, 33 das 275 decisões tinham esse link; nas demais, o DJEN só publicou a pauta, um aviso sem o texto ou nada. O link da consulta de documento do PJe que o DJEN informa não entra: conferido em 02/12/2026, não abre o acórdão.
 - Mostra, em cada pasta da decisão, o resultado para o Município (favorável, desfavorável, parcial, sem exame de mérito, inconclusivo, tutela de urgência não avaliada ou "não se aplica" quando o exequente é sindicato) e filtra por esse resultado. Na íntegra aparecem a justificativa, o trecho que a sustenta, a base dos honorários contratuais (Destaque) e o sentido (Coisa julgada). O mapa de pastas indica quantas decisões são favoráveis e desfavoráveis em cada uma.
 - A avaliação vem de `avaliacao_municipio.csv`; para corrigir um resultado, edite a planilha e rode `python gerar_buscador.py`.
 
@@ -54,6 +55,7 @@ São 275 decisões ao todo; uma decisão pode estar em mais de uma pasta e 16 n�
 | `gerar_buscador.py` | gera o HTML e a planilha |
 | `modelo.html` | modelo da página |
 | `verificar_buscador.py` | testes no navegador (Playwright) |
+| `mapear_links.py` | consulta o DJEN (API pública do CNJ), associa cada decisão à sua publicação e verifica os links do botão "Ver pdf" |
 | `_dados/` | base coletada do acervo do CJF e texto dos dois PDFs |
 | `mm/` | estilo, fonte Outfit (licença SIL OFL) e logo |
 
@@ -65,7 +67,7 @@ Requer Python 3.10 ou superior.
 python gerar_buscador.py
 ```
 
-Para corrigir uma classificação, edite `revisao_manual.json` e rode o comando de novo. Para testar (requer `pip install playwright` e `playwright install chromium`):
+Para corrigir uma classificação, edite `revisao_manual.json` e rode o comando de novo. Para atualizar os links do "Ver pdf", rode antes `python mapear_links.py coletar`, `casar` e `validar` (a coleta leva cerca de 30 minutos pelo limite da API; apague `_dados/djen/` para coletar de novo). Para testar (requer `pip install playwright` e `playwright install chromium`):
 
 ```
 python verificar_buscador.py

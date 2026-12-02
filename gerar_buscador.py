@@ -82,12 +82,29 @@ def avaliacoes() -> dict:
     return saida
 
 
+LINKS = AQUI / "_dados" / "links_djen.json"
+
+
+def links() -> dict:
+    """{id: {u, k}}: link do botão "Ver pdf", só quando funciona (gerado por mapear_links.py).
+
+    Só a certidão do DJEN, quando a publicação traz o texto da decisão e a certidão abre em PDF.
+    O link da consulta do PJe ficou de fora: conferido pelo advogado em 02/12/2026, não abre o acórdão."""
+    if not LINKS.exists():
+        return {}
+    saida = {}
+    for i, x in json.loads(LINKS.read_text(encoding="utf-8")).items():
+        if x["texto_integral"] and x.get("certidao_ok"):
+            saida[i] = {"u": x["certidao"], "k": "certidao"}
+    return saida
+
+
 def ordem(data: str) -> str:
     m = re.match(r"(\d{2})/(\d{2})/(\d{4})", data or "")
     return f"{m.group(3)}{m.group(2)}{m.group(1)}" if m else "00000000"
 
 
-def registro(d: dict, av: dict) -> dict:
+def registro(d: dict, av: dict, lk: dict) -> dict:
     classe_nome, sigla = K.classe_curta(d["classe"])
     faltam = [k for k in d["pastas"] if k not in av.get(d["id"], {})]
     if av and faltam:
@@ -102,6 +119,7 @@ def registro(d: dict, av: dict) -> dict:
         "pa": {k: 1 for k in d["pastas"]},
         "av": {k: v for k, v in av.get(d["id"], {}).items() if k in d["pastas"]},
         "ax": d["aux"],
+        "lk": lk.get(d["id"]),
     }
 
 
@@ -124,9 +142,10 @@ def main() -> None:
                     w.writerow(base + [nomes[k], p["criterio"], p["nota"], p["trecho"]])
 
     av = avaliacoes()
+    lk = links()
     pacote = {
         "pastas": K.PASTAS, "auxiliares": K.AUXILIARES, "limites": LIMITES,
-        "decisoes": [registro(d, av) for d in decisoes],
+        "decisoes": [registro(d, av, lk) for d in decisoes],
     }
     dados = json.dumps(pacote, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = build_inline(AQUI / "modelo.html")

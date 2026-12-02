@@ -61,6 +61,7 @@ a{color:var(--mm-verde-tinta)}
 .botao.cheio{background:var(--mm-menta);color:#fff}
 .botao.discreto{border-color:var(--mm-linha);color:var(--mm-texto)}
 .botao.discreto:hover{background:var(--mm-verde-10);color:var(--mm-verde-tinta)}
+a.botao{text-decoration:none;display:inline-block}
 
 /* resumo */
 .resumo{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding-bottom:14px;border-bottom:1px solid var(--mm-linha);flex-wrap:wrap}
@@ -421,7 +422,7 @@ function htmlItem(d, ts){
     + (pastas ? '<div class="pastas">' + pastas + '</div>' : "")
     + (d.pdf ? '<div class="fonte-pdf">' + esc(d.f) + (d.or ? ' · ' + esc(d.or) : "") + '</div>' : "")
     + (aberto ? "" : '<div class="previa">' + previa(d, ts) + '</div>')
-    + '<div class="ver"><button class="botao discreto" type="button" data-abrir="' + esc(d.id) + '">' + (aberto ? "Recolher" : "Ver íntegra") + '</button><button class="botao discreto" type="button" data-ref="' + esc(d.id) + '">Copiar referência</button></div>';
+    + '<div class="ver"><button class="botao discreto" type="button" data-abrir="' + esc(d.id) + '">' + (aberto ? "Recolher" : "Ver íntegra") + '</button><button class="botao discreto" type="button" data-ref="' + esc(d.id) + '">Copiar referência</button>' + botoesDoc(d) + '</div>';
   if(aberto){
     h += '<div class="integra">';
     var ks = Object.keys(d.av).sort(function(a,b){return ordemPasta[a]-ordemPasta[b];});
@@ -443,6 +444,12 @@ function htmlItem(d, ts){
     h += '</div>';
   }
   return h + '</li>';
+}
+// "Ver pdf": certidão do DJEN, só quando a publicação traz o texto da decisão
+function botoesDoc(d){
+  if(!d.lk) return "";
+  return '<a class="botao discreto" href="' + esc(d.lk.u) + '" target="_blank" rel="noopener noreferrer"'
+    + ' title="Certidão da publicação no DJEN, em PDF, com o texto da decisão">Ver pdf</a>';
 }
 var ordemPasta = {}; PASTAS.forEach(function(p,i){ordemPasta[p[0]] = i;});
 

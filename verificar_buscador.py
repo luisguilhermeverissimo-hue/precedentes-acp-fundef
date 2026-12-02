@@ -1,3 +1,4 @@
+import re
 import sys
 from pathlib import Path
 
@@ -118,6 +119,19 @@ with sync_playwright() as p:
     pg.wait_for_timeout(250)
     sem_av = pg.evaluate("window.__buscador.D.filter(d => Object.keys(d.pa).some(k => !d.av[k])).length")
     checar("toda decisão × pasta tem avaliação", sem_av == 0, str(sem_av))
+    # botão "Ver pdf": só nas decisões com link funcional, logo depois de "Copiar referência"
+    com_link = pg.evaluate("window.__buscador.D.filter(d => d.lk).length")
+    pg.evaluate("(() => { const b = window.__buscador; b.estado.limite = 9999; b.tudo(); })()")
+    pg.wait_for_timeout(300)
+    botoes = pg.locator("#lista a.botao", has_text="Ver pdf")
+    checar("botão 'Ver pdf' = decisões com link", botoes.count() == com_link and com_link > 0, f"{botoes.count()}/{com_link}")
+    ordem_ok = pg.evaluate("[...document.querySelectorAll('#lista a.botao')].every(a => a.previousElementSibling && a.previousElementSibling.textContent === 'Copiar referência')")
+    hrefs = pg.evaluate("[...document.querySelectorAll('#lista a.botao')].map(a => a.href)")
+    checar("'Ver pdf' ao lado de 'Copiar referência', só certidão do DJEN",
+           ordem_ok and all(re.match(r"https://comunicaapi\.pje\.jus\.br/api/v1/comunicacao/\w+/certidao$", h) for h in hrefs),
+           str(hrefs[:2]))
+    pg.click("#limparTudo")
+    pg.wait_for_timeout(250)
     checar("sem erros de JavaScript", not erros, str(erros[:3]))
 
     # tela estreita
