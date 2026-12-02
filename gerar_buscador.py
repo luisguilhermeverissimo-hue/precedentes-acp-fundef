@@ -1,4 +1,4 @@
-"""Gera o buscador de precedentes (precedentes-fundef-trf1.html) e a planilha de auditoria (classificacao.csv).
+"""Gera o buscador de precedentes (index.html) e a planilha de auditoria (classificacao.csv).
 
 Uso: python gerar_buscador.py
 Lê _dados/ (base do acervo do CJF e PDFs fornecidos pelo escritório) e revisao_manual.json.
@@ -52,8 +52,34 @@ LIMITES = (
     "o acervo não traz o voto dos acórdãos. Duas decisões vêm de PDFs do PJe fornecidos pelo escritório e estão marcadas. "
     "A data é a do acervo e pode diferir da data da sessão. Monocráticas sem órgão no acervo têm a turma deduzida pelo relator. "
     "Classificação nas pastas feita por regras de texto, com leitura integral das pastas menores e conferência por amostra das maiores; "
-    "o trecho que justifica cada classificação está na planilha classificacao.csv. Confira o inteiro teor antes de citar."
+    "o trecho que justifica cada classificação está na planilha classificacao.csv. "
+    "O resultado para o Município em cada pasta foi avaliado por leitura da parte decisória (nos acórdãos, da ementa) e está em "
+    "avaliacao_municipio.csv; monocráticas que só apreciam tutela de urgência não foram avaliadas. "
+    "Excluídas 36 decisões do acervo que não são cumprimento da ACP (lista em revisao_manual.json). Confira o inteiro teor antes de citar."
 )
+
+AVALIACAO = AQUI / "avaliacao_municipio.csv"
+# resultado para o Município (avaliacao_municipio.csv) -> código curto usado no buscador
+COD_RESULTADO = {
+    "favorável": "fav", "desfavorável": "desf", "parcial": "parc", "sem exame de mérito": "sem",
+    "inconclusivo": "inc", "não avaliada (tutela de urgência)": "tut", "não se aplica (sindicato exequente)": "nsa",
+}
+
+
+def avaliacoes() -> dict:
+    """{id: {chave_da_pasta: {r, j, t, b, s}}} lido de avaliacao_municipio.csv (vazio se o arquivo não existir)."""
+    if not AVALIACAO.exists():
+        return {}
+    chave = {nome: k for k, nome in K.PASTAS}
+    saida = {}
+    with open(AVALIACAO, encoding="utf-8-sig", newline="") as f:
+        for x in csv.DictReader(f, delimiter=";"):
+            r = COD_RESULTADO.get(x["resultado_municipio"])
+            if r is None or x["pasta"] not in chave:
+                raise SystemExit(f"avaliacao_municipio.csv: linha inválida {x['id']} / {x['pasta']} / {x['resultado_municipio']}")
+            saida.setdefault(x["id"], {})[chave[x["pasta"]]] = {
+                "r": r, "j": x["justificativa"], "t": x["trecho"], "b": x["base_honorarios"], "s": x["sentido"]}
+    return saida
 
 
 def ordem(data: str) -> str:
@@ -61,8 +87,11 @@ def ordem(data: str) -> str:
     return f"{m.group(3)}{m.group(2)}{m.group(1)}" if m else "00000000"
 
 
-def registro(d: dict) -> dict:
+def registro(d: dict, av: dict) -> dict:
     classe_nome, sigla = K.classe_curta(d["classe"])
+    faltam = [k for k in d["pastas"] if k not in av.get(d["id"], {})]
+    if av and faltam:
+        raise SystemExit(f"avaliacao_municipio.csv sem avaliação de {d['id']} nas pastas {faltam}")
     return {
         "id": d["id"], "p": d["processo"], "cl": d["classe"], "cln": classe_nome, "sig": sigla,
         "tipo": "Acórdão" if d["tipo"].startswith("Ac") else "Monocrática",
@@ -71,6 +100,7 @@ def registro(d: dict) -> dict:
         "em": d["ementa"], "de": d["decisao"], "vo": d.get("voto", ""),
         "f": d["fonte"], "dn": d.get("data_nota", ""), "or": d.get("origem", ""), "pdf": d["id"].startswith("PDF:"),
         "pa": {k: 1 for k in d["pastas"]},
+        "av": {k: v for k, v in av.get(d["id"], {}).items() if k in d["pastas"]},
         "ax": d["aux"],
     }
 
@@ -93,16 +123,17 @@ def main() -> None:
                     p = d["pastas"][k]
                     w.writerow(base + [nomes[k], p["criterio"], p["nota"], p["trecho"]])
 
+    av = avaliacoes()
     pacote = {
         "pastas": K.PASTAS, "auxiliares": K.AUXILIARES, "limites": LIMITES,
-        "decisoes": [registro(d) for d in decisoes],
+        "decisoes": [registro(d, av) for d in decisoes],
     }
     dados = json.dumps(pacote, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = build_inline(AQUI / "modelo.html")
     if "__DADOS__" not in html:
         raise SystemExit("modelo.html sem o marcador __DADOS__")
     html = html.replace("__DADOS__", dados)
-    destino = AQUI / "precedentes-fundef-trf1.html"
+    destino = AQUI / "index.html"
     destino.write_text(html, encoding="utf-8")
 
     contagem = {k: sum(k in d["pastas"] for d in decisoes) for k, _ in K.PASTAS}

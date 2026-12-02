@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 AQUI = Path(__file__).parent
-ARQ = (AQUI / "precedentes-fundef-trf1.html").resolve().as_uri()
+ARQ = (AQUI / "index.html").resolve().as_uri()
 PREV = AQUI / "_previas"
 PREV.mkdir(exist_ok=True)
 falhas = []
@@ -28,7 +28,8 @@ with sync_playwright() as p:
     pg.goto(ARQ)
     pg.wait_for_timeout(600)
     total = lambda: int(pg.inner_text("#total"))
-    checar("carrega 311", total() == 311, str(total()))
+    TOTAL = 275  # 311 do acervo e PDFs, menos as 36 excluídas em revisao_manual.json
+    checar(f"carrega {TOTAL}", total() == TOTAL, str(total()))
     checar("fonte Outfit carregada", pg.evaluate("document.fonts.check('300 16px Outfit')"))
     checar("sem requisições externas", not externas, str(externas[:3]))
     pg.screenshot(path=str(PREV / "1-inicial.png"), full_page=False)
@@ -71,7 +72,7 @@ with sync_playwright() as p:
     checar("qualquer/todas", qualquer == esperado_q and todas == esperado_t, f"{qualquer}/{esperado_q} {todas}/{esperado_t}")
     pg.click("#limparTudo")
     pg.wait_for_timeout(250)
-    checar("limpar filtros volta a 311", total() == 311)
+    checar(f"limpar filtros volta a {TOTAL}", total() == TOTAL)
 
     # filtros gerais
     pg.check("#f-turma input[value='8ª Turma']")
@@ -105,6 +106,18 @@ with sync_playwright() as p:
     checar("contagem ao lado da pasta = total filtrado", soma_ok)
     texto = pg.evaluate("(() => { const b = window.__buscador; b.estado.pastas = ['extrapolacao']; b.tudo(); return document.querySelector('#lista').innerText; })()")
     checar("Areia Branca em Extrapolação com marca de PDF", "1034146-79.2023" in texto and "PDF do PJe" in texto)
+    # resultado para o Município
+    b = pg.evaluate("(() => { const b = window.__buscador; b.estado.pastas = []; b.estado.avm = []; b.tudo(); return 1; })()")
+    pg.check("#f-pastas input[value=destaque]")
+    pg.check("#f-avm input[value=desf]")
+    pg.wait_for_timeout(250)
+    esperado = pg.evaluate("window.__buscador.D.filter(d => d.av.destaque && d.av.destaque.r === 'desf').length")
+    checar("Destaque + desfavorável", total() == esperado and esperado > 0, f"{total()}/{esperado}")
+    checar("pasta mostra o resultado", pg.locator("#lista .pasta.av-desf").count() > 0)
+    pg.click("#limparTudo")
+    pg.wait_for_timeout(250)
+    sem_av = pg.evaluate("window.__buscador.D.filter(d => Object.keys(d.pa).some(k => !d.av[k])).length")
+    checar("toda decisão × pasta tem avaliação", sem_av == 0, str(sem_av))
     checar("sem erros de JavaScript", not erros, str(erros[:3]))
 
     # tela estreita

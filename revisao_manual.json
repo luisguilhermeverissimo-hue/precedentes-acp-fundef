@@ -1,28 +1,107 @@
 {
-  "_leia": "Revisão manual da classificação. 'incluir' e 'excluir' por pasta (ids da base); 'notas' por decisão e pasta. Para corrigir: edite este arquivo e rode gerar_buscador.py.",
+  "_leia": "Revisão manual da classificação. 'incluir' e 'excluir' por pasta (ids da base); 'notas' por decisão e pasta. Para corrigir: edite este arquivo e rode gerar_buscador.py. 'excluir_decisoes': decisões retiradas do buscador por não serem cumprimento da ACP 0050616-27.1999.4.03.6100 (id: motivo).",
+  "excluir_decisoes": {
+    "TRF1:280778": "Execução de título coletivo do SINDCOM (GDPGTAS de aposentados e pensionistas); sem relação com o FUNDEF.",
+    "TRF1:270614": "Execução de reajuste de 28,86% de servidores (ACP 0005019-15.1997.4.03.6000); sem relação com o FUNDEF.",
+    "TRF1:1186242": "Legitimidade de sindicato para questionar contribuição previdenciária patronal; não é cumprimento da ACP.",
+    "TRF1:1186235": "Legitimidade de sindicato para questionar contribuição previdenciária patronal; não é cumprimento da ACP.",
+    "TRF1:1186233": "Legitimidade de sindicato para questionar contribuição previdenciária patronal; não é cumprimento da ACP.",
+    "TRF1:1193657": "Ação de improbidade sobre cessão antecipada de precatório do FUNDEF; não é cumprimento da ACP.",
+    "TRF1:1211186": "Ação de rito comum de Município sobre complementação do FUNDEB; não é cumprimento da ACP.",
+    "TRF1:1152378": "Ação de conhecimento de Município sobre repasses do FUNDEB; não é cumprimento da ACP.",
+    "TRF1:1152380": "Ação de conhecimento de Município fundada no título da ACP (procedência em primeiro grau); não é cumprimento da ACP.",
+    "TRF1:1211159": "Embargos à execução de título diverso (período distinto do executado com base na ACP); não é cumprimento da ACP.",
+    "TRF1:301760": "Ação ordinária do Município (2001-2005); extinta por coisa julgada diante da execução da ACP; não é cumprimento da ACP.",
+    "TRF1:291026": "Execução de título de ação individual do Município de Araioses (Ação Ordinária 0034029-23.2005.4.01.3400); não é cumprimento da ACP.",
+    "TRF1:290296": "Ação do MPF sobre contrato de honorários e destaque em precatório de ação individual; não é cumprimento da ACP.",
+    "TRF1:295756": "Ação civil pública da União contra contrato de honorários advocatícios do Município; não é cumprimento da ACP.",
+    "TRF1:281022": "Conflito de competência em ação da União para anular contrato de honorários advocatícios; não é cumprimento da ACP.",
+    "TRF1:1165810": "Ação de sindicato contra o Município sobre a aplicação de 60% de precatório; não é cumprimento da ACP.",
+    "TRF1:1165097": "Ação de sindicato contra o Município sobre a aplicação de 60% de precatório; não é cumprimento da ACP.",
+    "TRF1:306069": "Efeito suspensivo pedido pelo Estado do Piauí em outra ação civil pública (1018634-26.2019.4.01.4000); sem relação com a ACP do FUNDEF.",
+    "TRF1:306067": "Reclamação do Estado do Piauí em outra ação civil pública (1018634-26.2019.4.01.4000); sem relação com a ACP do FUNDEF.",
+    "TRF1:282861": "Ação ordinária sobre o CAQi (Parecer CNE/CEB 08/2010); não é cumprimento da ACP.",
+    "TRF1:282685": "Ação ordinária sobre o CAQi; não é cumprimento da ACP.",
+    "TRF1:287642": "Ação civil pública própria de sindicato (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:287641": "Ação civil pública própria de sindicato (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:293969": "Ação própria de sindicato contra a União (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:293968": "Ação própria de sindicato contra a União (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:293967": "Ação própria de sindicato contra a União (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:293966": "Ação própria de sindicato contra a União (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:293965": "Ação própria de sindicato contra a União (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:293964": "Ação própria de sindicato contra a União (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:1185466": "Ação coletiva própria de sindicato sobre o FUNDEB (2007 em diante); não é cumprimento da ACP.",
+    "TRF1:1164523": "Ação coletiva própria de sindicato sobre o FUNDEB (2007 em diante); não é cumprimento da ACP.",
+    "TRF1:1193765": "Ação civil pública própria de sindicato (FUNDEF/FUNDEB); não é cumprimento da ACP.",
+    "TRF1:1189472": "Ação civil coletiva própria de sindicato (FUNDEB); não é cumprimento da ACP.",
+    "TRF1:294419": "Ação civil pública própria de sindicato (1095767-62.2023.4.01.3400); não é cumprimento da ACP.",
+    "TRF1:301726": "Ação civil pública própria de sindicato, suspensa pelo Tema 1.408/STJ; não é cumprimento da ACP.",
+    "TRF1:301725": "Ação civil pública própria de sindicato, suspensa pelo Tema 1.408/STJ; não é cumprimento da ACP."
+  },
   "incluir": {
     "ajuste": [
-      "PDF:1016625-19.2026.4.01.0000", "PDF:1034146-79.2023.4.01.0000",
-      "TRF1:283964", "TRF1:300509", "TRF1:297867", "TRF1:291053", "TRF1:291288",
-      "TRF1:285085", "TRF1:297722", "TRF1:297705"
+      "PDF:1016625-19.2026.4.01.0000",
+      "PDF:1034146-79.2023.4.01.0000",
+      "TRF1:283964",
+      "TRF1:300509",
+      "TRF1:297867",
+      "TRF1:291053",
+      "TRF1:291288",
+      "TRF1:285085",
+      "TRF1:297722",
+      "TRF1:297705"
     ],
     "art104": [
-      "TRF1:297729", "TRF1:297047", "TRF1:305807", "TRF1:1198537", "TRF1:1169127", "TRF1:297441",
-      "TRF1:1186328", "TRF1:285010", "TRF1:1209010", "TRF1:1191232", "TRF1:288789", "TRF1:1169160"
+      "TRF1:297729",
+      "TRF1:297047",
+      "TRF1:305807",
+      "TRF1:1198537",
+      "TRF1:1169127",
+      "TRF1:297441",
+      "TRF1:1186328",
+      "TRF1:285010",
+      "TRF1:1209010",
+      "TRF1:1191232",
+      "TRF1:288789",
+      "TRF1:1169160"
     ],
-    "renuncia": ["TRF1:300599"],
+    "renuncia": [
+      "TRF1:300599"
+    ],
     "extrapolacao": [
-      "PDF:1034146-79.2023.4.01.0000", "TRF1:300509", "TRF1:306069", "TRF1:1211186", "TRF1:1193657", "TRF1:1211526"
+      "PDF:1034146-79.2023.4.01.0000",
+      "TRF1:300509",
+      "TRF1:306069",
+      "TRF1:1211186",
+      "TRF1:1193657",
+      "TRF1:1211526"
     ],
-    "equidade": ["TRF1:290959", "TRF1:282861"],
+    "equidade": [
+      "TRF1:290959",
+      "TRF1:282861"
+    ],
     "supressao": [
-      "TRF1:297726", "TRF1:1150155", "TRF1:306069", "TRF1:1208415", "TRF1:290298", "TRF1:1211526", "TRF1:1211514"
+      "TRF1:297726",
+      "TRF1:1150155",
+      "TRF1:306069",
+      "TRF1:1208415",
+      "TRF1:290298",
+      "TRF1:1211526",
+      "TRF1:1211514"
     ],
-    "nt07": ["TRF1:285085", "PDF:1034146-79.2023.4.01.0000"],
-    "coisa_julgada": ["PDF:1034146-79.2023.4.01.0000", "PDF:1016625-19.2026.4.01.0000"]
+    "nt07": [
+      "TRF1:285085",
+      "PDF:1034146-79.2023.4.01.0000"
+    ],
+    "coisa_julgada": [
+      "PDF:1034146-79.2023.4.01.0000",
+      "PDF:1016625-19.2026.4.01.0000"
+    ]
   },
   "excluir": {
-    "art104": ["TRF1:284989"]
+    "art104": [
+      "TRF1:284989"
+    ]
   },
   "notas": {
     "PDF:1016625-19.2026.4.01.0000": {
@@ -36,26 +115,61 @@
       "coisa_julgada": "Os critérios jurídicos do título não podem ser rediscutidos no cumprimento de sentença; ato administrativo superveniente não modifica os parâmetros do título transitado em julgado.",
       "nt07": "Mantido o afastamento da Nota Técnica n. 07/2018; rejeitado o pedido da União de definição da receita prevista como critério do VMAA."
     },
-    "TRF1:283964": {"ajuste": "Rejeita a correção monetária apenas após o ajuste anual do FUNDEF; agravo da União desprovido."},
+    "TRF1:283964": {
+      "ajuste": "Rejeita a correção monetária apenas após o ajuste anual do FUNDEF; agravo da União desprovido."
+    },
     "TRF1:300509": {
       "ajuste": "Não conhece da insurgência da União sobre o critério de atualização, por falta de dialeticidade. A decisão de origem, transcrita, fixou correção mensal e determinou encontro de contas.",
       "extrapolacao": "Não conhecimento parcial do agravo da União (destaque e atualização) por ausência de impugnação específica dos fundamentos da decisão recorrida."
     },
-    "TRF1:297867": {"ajuste": "Mantém a correção desde a data de cada parcela devida, afastando o termo inicial no último ajuste do exercício."},
-    "TRF1:291053": {"ajuste": "Em sentido diverso: mantém a dedução de valores negativos dos períodos em que o repasse superou o devido, por entender que não altera o título (critério de liquidação)."},
-    "TRF1:291288": {"ajuste": "Rejeita o termo inicial da correção no último ajuste anual das contas do FUNDEF."},
-    "TRF1:285085": {"ajuste": "Reforma a decisão que fixara a correção apenas após o ajuste anual; atualização desde cada repasse a menor.", "nt07": "Afasta a Nota Técnica n. 07/2018 e a receita prevista adotadas na origem."},
-    "TRF1:297722": {"ajuste": "Rejeita a atualização apenas a partir do último ajuste anual do FUNDEF."},
-    "TRF1:297705": {"ajuste": "Controvérsia restrita ao termo inicial da correção; mantida a atualização mensal."},
-    "TRF1:300599": {"renuncia": "Decisão representativa da pasta. A renúncia à execução em outro cumprimento de sentença, embora não homologada naquele juízo, basta para afastar a alegada cumulação de execuções, dada a ciência inequívoca da União e do MPF."},
-    "TRF1:306069": {"extrapolacao": "Matéria não deduzida antes: inovação recursal e supressão de instância."},
-    "TRF1:1211186": {"extrapolacao": "Examina a alegada violação à dialeticidade no recurso da União."},
-    "TRF1:1193657": {"extrapolacao": "Examina o conhecimento da apelação diante da alegada ausência de impugnação específica aos fundamentos da sentença."},
-    "TRF1:1211526": {"extrapolacao": "Examina nulidade por suposta violação à dialeticidade e o exame de temas não apreciados na origem."},
-    "TRF1:290959": {"equidade": "Examina a fixação de honorários por equidade (art. 85, § 8º, do CPC) em lugar dos percentuais do § 3º."},
-    "TRF1:282861": {"equidade": "Pedido de fixação de honorários por equidade deduzido em embargos de declaração, com efeitos modificativos."},
-    "TRF1:1209010": {"art104": "O ajuizamento de ação individual configura renúncia aos efeitos do título coletivo apenas na extensão da pretensão deduzida individualmente."},
-    "TRF1:305807": {"art104": "Ação individual com ciência inequívoca da ação coletiva e sem pedido de suspensão: renúncia aos efeitos da coisa julgada coletiva (tutela recursal)."},
-    "TRF1:297047": {"art104": "Não há opt-out (art. 104 do CDC) quando a ação individual versa sobre período diverso do abrangido pela coletiva."}
+    "TRF1:297867": {
+      "ajuste": "Mantém a correção desde a data de cada parcela devida, afastando o termo inicial no último ajuste do exercício."
+    },
+    "TRF1:291053": {
+      "ajuste": "Em sentido diverso: mantém a dedução de valores negativos dos períodos em que o repasse superou o devido, por entender que não altera o título (critério de liquidação)."
+    },
+    "TRF1:291288": {
+      "ajuste": "Rejeita o termo inicial da correção no último ajuste anual das contas do FUNDEF."
+    },
+    "TRF1:285085": {
+      "ajuste": "Reforma a decisão que fixara a correção apenas após o ajuste anual; atualização desde cada repasse a menor.",
+      "nt07": "Afasta a Nota Técnica n. 07/2018 e a receita prevista adotadas na origem."
+    },
+    "TRF1:297722": {
+      "ajuste": "Rejeita a atualização apenas a partir do último ajuste anual do FUNDEF."
+    },
+    "TRF1:297705": {
+      "ajuste": "Controvérsia restrita ao termo inicial da correção; mantida a atualização mensal."
+    },
+    "TRF1:300599": {
+      "renuncia": "Decisão representativa da pasta. A renúncia à execução em outro cumprimento de sentença, embora não homologada naquele juízo, basta para afastar a alegada cumulação de execuções, dada a ciência inequívoca da União e do MPF."
+    },
+    "TRF1:306069": {
+      "extrapolacao": "Matéria não deduzida antes: inovação recursal e supressão de instância."
+    },
+    "TRF1:1211186": {
+      "extrapolacao": "Examina a alegada violação à dialeticidade no recurso da União."
+    },
+    "TRF1:1193657": {
+      "extrapolacao": "Examina o conhecimento da apelação diante da alegada ausência de impugnação específica aos fundamentos da sentença."
+    },
+    "TRF1:1211526": {
+      "extrapolacao": "Examina nulidade por suposta violação à dialeticidade e o exame de temas não apreciados na origem."
+    },
+    "TRF1:290959": {
+      "equidade": "Examina a fixação de honorários por equidade (art. 85, § 8º, do CPC) em lugar dos percentuais do § 3º."
+    },
+    "TRF1:282861": {
+      "equidade": "Pedido de fixação de honorários por equidade deduzido em embargos de declaração, com efeitos modificativos."
+    },
+    "TRF1:1209010": {
+      "art104": "O ajuizamento de ação individual configura renúncia aos efeitos do título coletivo apenas na extensão da pretensão deduzida individualmente."
+    },
+    "TRF1:305807": {
+      "art104": "Ação individual com ciência inequívoca da ação coletiva e sem pedido de suspensão: renúncia aos efeitos da coisa julgada coletiva (tutela recursal)."
+    },
+    "TRF1:297047": {
+      "art104": "Não há opt-out (art. 104 do CDC) quando a ação individual versa sobre período diverso do abrangido pela coletiva."
+    }
   }
 }

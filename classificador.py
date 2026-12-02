@@ -232,10 +232,12 @@ def decisoes_pdf() -> list[dict]:
 def base() -> list[dict]:
     catalogo = {d["id"]: d for d in json.loads((DADOS / "catalogo.json").read_text(encoding="utf-8"))}
     completos = json.loads((DADOS / "classificado.json").read_text(encoding="utf-8"))
+    # decisões que não são cumprimento da ACP 0050616-27.1999.4.03.6100 (revisao_manual.json, "excluir_decisoes")
+    excluidas = revisao().get("excluir_decisoes", {})
     saida = []
     for d in completos:
         c = catalogo[d["id"]]
-        if c["grupo"] == "fora":
+        if c["grupo"] == "fora" or d["id"] in excluidas:
             continue
         turma, inferida = turma_de(c["turma"])
         saida.append({
